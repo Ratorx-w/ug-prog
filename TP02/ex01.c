@@ -1,6 +1,7 @@
+
 void	ft_print(void)
 {
-	write(1, "Pas de bras pas de chocolat\n", 29);
+	write(1, "Pas de bras pas de chocolat\n", 28);
 }
 
 void	ft_print_more(int number)
