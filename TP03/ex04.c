@@ -1,13 +1,17 @@
-int ft_sqrt(int number)
+int	ft_sqrt(int nb)
 {
-    int i;
+	int	i;
 
-    if (number < 0)
-        return (-1);
-    i = 0;
-    while (i <= number / (i + 1))
-        i++;
-    if (i * i == number)
-        return (i);
-    return (-1);
+	if (nb == 0)
+		return (0);
+	if (nb < 0)
+		return (-1);
+	i = 1;
+	while (i <= nb / i)
+	{
+		if (i * i == nb)
+			return (i);
+		i++;
+	}
+	return (0);
 }
